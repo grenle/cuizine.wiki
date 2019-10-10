@@ -16,8 +16,7 @@ Google recommends JSON-LD, but it is pure data. Must we parse and create / graft
 schema.org has a [postal address](https://schema.org/PostalAddress) metadata, here is example #1 encoded in RDFa with only the postal address part:
 
 ```
-<div vocab="http://schema.org/"
-     class="address" property="address"
+<div class="address" property="address"
      typeof="PostalAddress">
       <span property="streetAddress">7 S. Broadway</span>
       <span property="addressLocality">Denver</span>
