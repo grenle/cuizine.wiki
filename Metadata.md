@@ -1,0 +1,14 @@
+
+[Metadata Standards](https://en.wikipedia.org/wiki/Metadata_standard) formalise the encoding of machine readable information.
+
+The three starts on the web are RDFa, Microdata, JSON-LD. [Wikipedia has overview of Microdata](https://en.wikipedia.org/wiki/Microdata_(HTML))
+
+Google has overview of ["structured data"](https://developers.google.com/search/docs/guides/intro-structured-data)
+And [recommendations](https://developers.google.com/search/docs/guides/prototype.html) for writing pages.
+and an [example gallery](https://developers.google.com/search/docs/guides/search-gallery)
+
+Google has also published [structured data guidelines](https://developers.google.com/search/docs/guides/sd-policies)
+
+Many things can be formalised and made machine readable FTW.
+
+Google recommends JSON-LD, but it is pure data. Must we parse and create / graft DOM fragment? RDFa and microdata are annotations to the page I used RDFa because I know RDF a little bit.
