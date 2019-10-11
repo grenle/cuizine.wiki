@@ -11,7 +11,7 @@ Google has also published [structured data guidelines](https://developers.google
 
 Many things can be formalised and made machine readable FTW.
 
-Google recommends JSON-LD, but it is pure data. Must we parse and create / graft DOM fragment? RDFa and microdata are annotations to the page I used RDFa because I know RDF a little bit.
+Google recommends JSON-LD, but it is pure data. Must we parse and create / graft DOM fragment? RDFa and microdata are annotations to the page which are both palpable [!!!!LINK TO SPEC!!!!] and machin
 
 schema.org has a [postal address](https://schema.org/PostalAddress) metadata, here is example #1 encoded in RDFa with only the postal address part:
 
