@@ -26,3 +26,5 @@ schema.org has a [postal address](https://schema.org/PostalAddress) metadata, he
 ```
 
 https://www.ionos.com/digitalguide/websites/website-creation/tutorial-microdata-markup-with-schemaorg/
+
+https://schema.org/docs/gs.html
