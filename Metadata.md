@@ -24,3 +24,5 @@ schema.org has a [postal address](https://schema.org/PostalAddress) metadata, he
       <span property="postalCode">80209</span>
 </div>
 ```
+
+https://www.ionos.com/digitalguide/websites/website-creation/tutorial-microdata-markup-with-schemaorg/
